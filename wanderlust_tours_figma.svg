@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2260" viewBox="0 0 1440 2260">
+<defs>
+  <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123B45"/><stop offset="1" stop-color="#168B7B"/></linearGradient>
+  <linearGradient id="goa" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F6B56C"/><stop offset="1" stop-color="#E97850"/></linearGradient>
+  <linearGradient id="kerala" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78B99B"/><stop offset="1" stop-color="#286B62"/></linearGradient>
+  <linearGradient id="manali" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A7C8DD"/><stop offset="1" stop-color="#527C9B"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#17343A" flood-opacity=".10"/></filter>
+  <style>
+    .sans{font-family:Inter,Arial,sans-serif}.nav{font-size:16px;fill:#29434A}.muted{fill:#6B7D80}.heading{font-size:38px;font-weight:700;fill:#17343A}.body{font-size:17px;fill:#617477}.small{font-size:14px;fill:#6B7D80}.white{fill:#fff}
+  </style>
+</defs>
+<rect width="1440" height="2260" fill="#FAF9F5"/>
+<!-- NAV -->
+<rect x="0" y="0" width="1440" height="88" fill="#FFFFFF"/>
+<text x="100" y="54" class="sans" font-size="25" font-weight="800" fill="#173F43">✈ Wanderlust<tspan fill="#D88B45"> Tours</tspan></text>
+<text x="760" y="53" class="sans nav">Home</text><text x="850" y="53" class="sans nav">Packages</text><text x="960" y="53" class="sans nav">Why Us</text><text x="1050" y="53" class="sans nav">Contact</text>
+<rect x="1155" y="20" width="185" height="48" rx="24" fill="#E58F45"/><text x="1247" y="50" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#fff">Plan your trip</text>
+<!-- HERO -->
+<rect x="0" y="88" width="1440" height="600" fill="url(#hero)"/>
+<circle cx="1150" cy="340" r="230" fill="#FFFFFF" opacity=".06"/><circle cx="1150" cy="340" r="165" fill="#FFFFFF" opacity=".06"/>
+<text x="120" y="225" class="sans" font-size="14" font-weight="700" letter-spacing="3" fill="#F6C48B">TRAVEL • EXPLORE • DISCOVER</text>
+<text x="120" y="310" class="sans white" font-size="66" font-weight="800">Explore the world</text>
+<text x="120" y="385" class="sans white" font-size="66" font-weight="800">with us.</text>
+<text x="122" y="438" class="sans" font-size="21" fill="#D8E8E4">Affordable travel packages for students,</text>
+<text x="122" y="470" class="sans" font-size="21" fill="#D8E8E4">families and friends. Your next story starts here.</text>
+<rect x="120" y="520" width="190" height="58" rx="29" fill="#E99A4E"/><text x="215" y="556" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#fff">Explore packages →</text>
+<text x="1010" y="330" class="sans" font-size="150" text-anchor="middle">🌍</text>
+<text x="1010" y="420" class="sans" font-size="18" text-anchor="middle" fill="#D8E8E4">Make memories that last</text>
+<!-- trust strip -->
+<rect x="120" y="645" width="1200" height="100" rx="18" fill="#FFFFFF" filter="url(#shadow)"/>
+<text x="220" y="688" class="sans" font-size="23" font-weight="800" fill="#173F43">3</text><text x="220" y="715" class="sans small">Curated destinations</text>
+<line x1="480" y1="670" x2="480" y2="720" stroke="#E7ECE8"/>
+<text x="580" y="688" class="sans" font-size="23" font-weight="800" fill="#173F43">Best value</text><text x="580" y="715" class="sans small">Budget-friendly trips</text>
+<line x1="850" y1="670" x2="850" y2="720" stroke="#E7ECE8"/>
+<text x="950" y="688" class="sans" font-size="23" font-weight="800" fill="#173F43">24/7</text><text x="950" y="715" class="sans small">Travel support</text>
+<!-- packages -->
+<text x="720" y="850" text-anchor="middle" class="sans heading">Popular packages</text>
+<text x="720" y="887" text-anchor="middle" class="sans body">Handpicked getaways for every kind of traveller.</text>
+<!-- card 1 -->
+<g filter="url(#shadow)"><rect x="120" y="935" width="370" height="475" rx="20" fill="#fff"/><rect x="120" y="935" width="370" height="220" rx="20" fill="url(#goa)"/><path d="M120 1125 Q220 1080 310 1120 T490 1105 V1155 H120Z" fill="#FCE0B8" opacity=".65"/></g>
+<text x="305" y="1058" text-anchor="middle" font-size="76">🏖️</text><text x="150" y="1205" class="sans" font-size="24" font-weight="700" fill="#17343A">Goa Beach Trip</text><text x="150" y="1242" class="sans body">4 Days / 3 Nights</text><text x="150" y="1278" class="sans small">Beaches, water sports and coastal fun.</text><text x="150" y="1340" class="sans" font-size="25" font-weight="800" fill="#23836D">₹ 8,999 <tspan font-size="14" font-weight="400" fill="#6B7D80">/ person</tspan></text><rect x="335" y="1310" width="125" height="48" rx="24" fill="#173F43"/><text x="397" y="1340" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#fff">Book now</text>
+<!-- card 2 -->
+<g filter="url(#shadow)"><rect x="535" y="935" width="370" height="475" rx="20" fill="#fff"/><rect x="535" y="935" width="370" height="220" rx="20" fill="url(#kerala)"/><path d="M535 1125 Q635 1080 725 1120 T905 1105 V1155 H535Z" fill="#D0E7D4" opacity=".55"/></g>
+<text x="720" y="1058" text-anchor="middle" font-size="76">🌴</text><text x="565" y="1205" class="sans" font-size="24" font-weight="700" fill="#17343A">Kerala Backwaters</text><text x="565" y="1242" class="sans body">5 Days / 4 Nights</text><text x="565" y="1278" class="sans small">Houseboat stay, tea gardens and more.</text><text x="565" y="1340" class="sans" font-size="25" font-weight="800" fill="#23836D">₹ 12,499 <tspan font-size="14" font-weight="400" fill="#6B7D80">/ person</tspan></text><rect x="750" y="1310" width="125" height="48" rx="24" fill="#173F43"/><text x="812" y="1340" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#fff">Book now</text>
+<!-- card 3 -->
+<g filter="url(#shadow)"><rect x="950" y="935" width="370" height="475" rx="20" fill="#fff"/><rect x="950" y="935" width="370" height="220" rx="20" fill="url(#manali)"/><path d="M950 1125 Q1050 1080 1140 1120 T1320 1105 V1155 H950Z" fill="#E1EDF3" opacity=".6"/></g>
+<text x="1135" y="1058" text-anchor="middle" font-size="76">🏔️</text><text x="980" y="1205" class="sans" font-size="24" font-weight="700" fill="#17343A">Manali Adventure</text><text x="980" y="1242" class="sans body">6 Days / 5 Nights</text><text x="980" y="1278" class="sans small">Snow, trekking and mountain views.</text><text x="980" y="1340" class="sans" font-size="25" font-weight="800" fill="#23836D">₹ 14,999 <tspan font-size="14" font-weight="400" fill="#6B7D80">/ person</tspan></text><rect x="1165" y="1310" width="125" height="48" rx="24" fill="#173F43"/><text x="1227" y="1340" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#fff">Book now</text>
+<!-- why us -->
+<rect x="0" y="1490" width="1440" height="330" fill="#EEF3EE"/>
+<text x="720" y="1570" text-anchor="middle" class="sans heading">Why travel with us?</text>
+<text x="720" y="1607" text-anchor="middle" class="sans body">Thoughtful planning, comfortable stays and support along the way.</text>
+<g class="sans" text-anchor="middle">
+<text x="330" y="1690" font-size="48">💰</text><text x="330" y="1730" font-size="21" font-weight="700" fill="#17343A">Best price</text><text x="330" y="1762" class="small">Budget-friendly packages</text>
+<text x="720" y="1690" font-size="48">🏨</text><text x="720" y="1730" font-size="21" font-weight="700" fill="#17343A">Good hotels</text><text x="720" y="1762" class="small">Clean and comfortable stays</text>
+<text x="1110" y="1690" font-size="48">📞</text><text x="1110" y="1730" font-size="21" font-weight="700" fill="#17343A">24/7 support</text><text x="1110" y="1762" class="small">Help whenever you need it</text>
+</g>
+<!-- booking -->
+<text x="720" y="1900" text-anchor="middle" class="sans heading">Book your trip</text>
+<text x="720" y="1937" text-anchor="middle" class="sans body">Tell us a little about your next getaway.</text>
+<rect x="360" y="1970" width="720" height="225" rx="20" fill="#fff" filter="url(#shadow)"/>
+<text x="410" y="2020" class="sans" font-size="14" font-weight="700" fill="#29434A">Full name</text><rect x="410" y="2035" width="285" height="48" rx="8" fill="#FAF9F5" stroke="#DDE5E0"/><text x="428" y="2065" class="sans small">Enter your name</text>
+<text x="735" y="2020" class="sans" font-size="14" font-weight="700" fill="#29434A">Email</text><rect x="735" y="2035" width="295" height="48" rx="8" fill="#FAF9F5" stroke="#DDE5E0"/><text x="753" y="2065" class="sans small">name@example.com</text>
+<text x="410" y="2120" class="sans" font-size="14" font-weight="700" fill="#29434A">Choose package</text><rect x="410" y="2135" width="285" height="42" rx="8" fill="#FAF9F5" stroke="#DDE5E0"/><text x="428" y="2162" class="sans small">Select a destination</text>
+<text x="735" y="2120" class="sans" font-size="14" font-weight="700" fill="#29434A">Travel date</text><rect x="735" y="2135" width="170" height="42" rx="8" fill="#FAF9F5" stroke="#DDE5E0"/><text x="753" y="2162" class="sans small">DD / MM / YYYY</text>
+<rect x="920" y="2135" width="110" height="42" rx="21" fill="#E58F45"/><text x="975" y="2162" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#fff">Submit</text>
+<!-- footer -->
+<rect x="0" y="2220" width="1440" height="40" fill="#173F43"/><text x="720" y="2247" text-anchor="middle" class="sans" font-size="13" fill="#D8E8E4">© 2026 Wanderlust Tours  |  Mini Project - RBU Nagpur</text>
+</svg>
